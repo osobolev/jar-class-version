@@ -1,0 +1,6 @@
+*.bat     text eol=crlf
+*.iss     text eol=crlf
+
+*.sh      text eol=lf
+*.service text eol=lf
+gradlew   text eol=lf
